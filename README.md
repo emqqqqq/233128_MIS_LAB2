@@ -76,17 +76,17 @@ incoming notifications while the application is in the foreground.
 
 ### Favorite Recipes
 
-<img src="screenshots/meal_favorites.png" width="250">
-<img src="screenshots/favorites.png" width="250">
+<img src="screenshots/meal_favorites.webp" width="250">
+<img src="screenshots/favorites.webp" width="250">
 
 ### Notifications
 
-<img src="screenshots/notification_permission.png" width="250">
-<img src="screenshots/daily_notification.png" width="250">
+<img src="screenshots/notification_permission.webp" width="250">
+<img src="screenshots/daily_notification.webp" width="250">
 
 ### Firebase Notification Campaign
 
-<img src="screenshots/firebase_campaign.png" width="600">
+<img src="screenshots/firebase_campaign.webp" width="600">
 
 ## Firebase Setup
 
