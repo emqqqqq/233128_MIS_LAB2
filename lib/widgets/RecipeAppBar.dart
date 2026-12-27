@@ -25,6 +25,12 @@ class RecipeAppBar extends StatelessWidget implements PreferredSizeWidget{
             Navigator.pushNamed(context, "/details", arguments: random);
           },
         ),
+        IconButton(
+          icon: const Icon(Icons.favorite),
+          onPressed: () {
+            Navigator.pushNamed(context, "/favorites");
+          },
+        ),
       ],
     );
   }

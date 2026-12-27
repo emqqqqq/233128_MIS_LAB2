@@ -40,3 +40,68 @@ flutter run
 
 <img src="screenshots/recipe_details.webp" width="250">
 <img src="screenshots/random_recipe.webp" width="250">
+
+# Lab Exercise 3 – Application Extension
+
+The application from Lab Exercise 2 has been extended
+with favorite recipes, Firebase integration and daily
+push notifications.
+
+## New Features
+
+- Add and remove favorite recipes.
+- View favorite recipes on a dedicated screen.
+- Firebase integration.
+- Daily push notifications scheduled through Firebase
+  Cloud Messaging, reminding users to discover a random recipe.
+- Notification display in foreground and background.
+
+## Additional Technologies
+
+- Provider
+- Firebase Core
+- Firebase Cloud Messaging
+- Flutter Local Notifications
+
+## Notifications
+
+Daily push notifications are scheduled through the Firebase
+Console using a recurring notification campaign.
+
+Firebase Cloud Messaging delivers notifications to the
+application. Flutter Local Notifications is used to display
+incoming notifications while the application is in the foreground.
+
+## Screenshots
+
+### Favorite Recipes
+
+<img src="screenshots/meal_favorites.png" width="250">
+<img src="screenshots/favorites.png" width="250">
+
+### Notifications
+
+<img src="screenshots/notification_permission.png" width="250">
+<img src="screenshots/daily_notification.png" width="250">
+
+### Firebase Notification Campaign
+
+<img src="screenshots/firebase_campaign.png" width="600">
+
+## Firebase Setup
+
+Firebase configuration files are excluded from version control.
+
+To configure Firebase for the project, run:
+
+```bash
+flutter pub get
+flutterfire configure
+flutter run
+```
+
+Firebase CLI and FlutterFire CLI must be installed.
+Android SDK 37 is required to compile the application.
+
+To enable daily push notifications, create a recurring
+notification campaign in the Firebase Console.

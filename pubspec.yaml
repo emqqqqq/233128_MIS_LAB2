@@ -1,5 +1,5 @@
 name: recipe_exercise
-description: "Lab exercise 2"
+description: "Lab exercise 3"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -37,7 +37,10 @@ dependencies:
   cupertino_icons: ^1.0.8
   http: ^1.7.0
   url_launcher: ^6.3.3
-
+  provider: ^6.1.6
+  firebase_core: ^5.3.0
+  flutter_local_notifications: ^23.2.0
+  firebase_messaging: ^17.2.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
